@@ -1,69 +1,57 @@
-# Hi, I'm Diego Carvalho 👋
+# Diego Carvalho 👋
 
-🚀 Full-Stack Developer focused on building scalable, modern web applications.  
-💻 Working with React, Next.js, TypeScript, Node.js & MongoDB.  
-📍 Based in Canada.
+Full-Stack Developer building thoughtful, scalable digital products.  
+React • Next.js • TypeScript • Node.js • MongoDB • Prisma  
 
----
-
-## 🧠 About Me
-
-I'm a growth-driven developer who enjoys transforming ideas into functional, clean, and scalable digital products.
-
-I care about:
-- Clean architecture
-- Maintainable code
-- Real-world problem solving
-- Continuous learning
-
-Currently improving my backend architecture skills and building full-stack projects that reflect production-level thinking.
+Based in Canada 🇨🇦
 
 ---
 
-## 🛠 Tech Stack
+## Product Mindset
 
-### Frontend
-- React
-- Next.js
-- TypeScript
-- TailwindCSS
+I build applications with a strong focus on:
 
-### Backend
-- Node.js
-- Express
-- MongoDB
-- Prisma ORM
+- Real user problems  
+- Behavioral insight & feedback loops  
+- Clean, scalable architecture  
+- Long-term product thinking  
 
-### Tools & Workflow
-- Git & GitHub
-- REST APIs
-- Postman
-- Vercel
-- Figma
+I’m especially interested in products that help people think better, act intentionally, and understand their own patterns.
 
 ---
 
-## 📌 Current Focus
+## 🚀 Currently Building — Breadcrumbs Note
 
-- Building full-stack applications with strong backend structure
-- Improving system design fundamentals
-- Writing cleaner, more scalable code
-- Preparing for mid-level developer responsibilities
+**Breadcrumbs Note** is a timestamp-based web app designed to help users observe their lives with clarity.
 
----
+It combines structured note capture with a Neuroscience AI agent that analyzes written entries and generates neuroscience-based insights.
 
-## 📊 GitHub Stats
+The product aims to:
 
-![Diego's GitHub stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical)
+- Surface behavioral patterns  
+- Reveal emotional triggers  
+- Encourage conscious habit reshaping  
+- Turn daily notes into structured self-knowledge  
 
----
-
-## 📫 Let's Connect
-
-- LinkedIn: (your link here)
-- Portfolio: (if you have one)
-- Email: (optional)
+Built with a full-stack architecture focused on scalability and iteration.
 
 ---
 
-_"Consistency beats intensity."_
+## 📝 Recent Build — Micro Actions Blog
+
+A content-driven platform centered on small, intentional actions that compound into long-term growth.
+
+Designed with simplicity, performance, and clarity as core product principles.
+
+---
+
+## 🤝 Open to Collaborate
+
+Interested in:
+
+- Early-stage SaaS projects  
+- Product-driven teams  
+- Full-stack development roles  
+- Purposeful tech initiatives  
+
+If you're building something meaningful, let's connect.
