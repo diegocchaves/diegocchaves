@@ -1,4 +1,4 @@
-# Diego Carvalho 👋
+# Diego Chaves 👋
 
 Full-Stack Developer building thoughtful, scalable digital products.  
 React • Next.js • TypeScript • Node.js • MongoDB • Prisma  
